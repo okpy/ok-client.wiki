@@ -1,6 +1,9 @@
 # Installation
 
 1. Clone this repository.
+
+        git clone https://github.com/Cal-CS-61A-Staff/ok-client.git
+
 2. Install [virtualenv](http://docs.python-guide.org/en/latest/dev/virtualenvs/)
 3. Create a virtualenv at the root of the repository:
 
@@ -30,3 +33,5 @@ All source code is found in the `client/` directory.
 ## Tests
 
 All tests are found in the `tests/` directory, which mirrors the structure of the `client/` directory. Each test file corresponds to a file in `client/`.
+
+`ok-client` uses Travis CI.
