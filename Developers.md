@@ -19,8 +19,14 @@
 
 ## Source code
 
-TODO
+All source code is found in the `client/` directory.
+
+* [[Models|Models]]: different data types that store information about the assignment
+* [[Configuration|Configuration]]: the configuration file for OK
+* [[Sources|Sources]]: sources from which tests are loaded
+* [[Protocols|Protocols]]: protocols that operate on tests
+* [[CLI|CLI]]: command line interface scripts
 
 ## Tests
 
-TODO
+All tests are found in the `tests/` directory, which mirrors the structure of the `client/` directory. Each test file corresponds to a file in `client/`.
