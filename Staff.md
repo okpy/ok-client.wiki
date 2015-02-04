@@ -29,5 +29,5 @@ Every assignment requires a file called `config.json`, which holds information a
 
 OK is able to handle different types of test formats. See the following for details on each type of test format.
 
-* [[Doctests|Handling doctests]]
-* [[OK tests|OK tests]]
+* [[Doctests|doctest]]
+* [[OK tests|ok_test]]
