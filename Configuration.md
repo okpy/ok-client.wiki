@@ -30,7 +30,7 @@ A list of files that constitute the student's submission. File names are specifi
 
 ## Tests
 
-A mapping of file patterns to test sources. See [[Sources|Sources]]for more details.
+A mapping of file patterns to test sources. See [[Sources|Sources]] for more details.
 
 ## Protocols
 
