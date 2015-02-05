@@ -1,6 +1,6 @@
 **Sources** are types of tests that OK can recognize. Each source describes how to load, interact with, and dump tests from a given file.
 
-## Staff interface
+# Staff interface
 
 Staff members can specify which sources they want to use for a particular assignment in the [[configuration file|Configuration]]'s `tests` field:
 
@@ -25,7 +25,7 @@ The following is a list of currently supported sources:
 * [[ok_test|ok_test]]: tests using OK's test format
 * [[doctest|doctest]]: doctests in a Python module
 
-## Developer interface
+# Developer interface
 
 Sources can be found in the directory `client/sources/`:
 
@@ -59,7 +59,7 @@ Each type of source is its own module (in the schematic above, `doctest` and `ok
 
 The names in the name-to-`Test` mapping are only used for students to specify certain tests. Each source can choose what to name its tests.
 
-### `Test` objects
+## `Test` objects
 
 The abstract class `client.sources.common.models.Test` is a [[serializable|Serializable]] object that defines an interface for Test objects.
 
