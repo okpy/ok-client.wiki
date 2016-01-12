@@ -22,7 +22,7 @@ The current format for configuration files is the following:
 
 The endpoint is unique to each assignment and notifies the server about the appropriate assignment to categorize submissions.
 
-**Note**: At the moment, there is no way for staff members to create endpoints for each assignment. You will have to notify @some3141
+Staff can create endpoints using the ok server admin interface. 
 
 ## Src
 
