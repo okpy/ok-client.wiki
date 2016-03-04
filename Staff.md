@@ -4,7 +4,7 @@ ok-client has many features, some of which are designed to work with the corresp
 
 * Test Unlocking: This is a feature designed to have students think through what the outcome of a test is before they are allowed to use it to test their project solutions
 * Analytics: We collect analytics about the students in each class so staff can figure out how their students are doing. The analytics are on our server.
-* Autograding: We do student side autograding, so that students can see which bugs still lie in their code.
+* Autograding: We do student side autograding, so that students can see which bugs still lie in their code. In addition, the server supports server side autograding (which runs a grading script you provide) for scoring purposes. 
 * Submission downloading from our server, so that you can easily get all student's final submissions for an assignment if desired.
 
 # Installing OK
