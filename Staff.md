@@ -6,6 +6,7 @@ ok-client has many features, some of which are designed to work with the corresp
 * Analytics: We collect analytics about the students in each class so staff can figure out how their students are doing. The analytics are on our server.
 * Autograding: We do student side autograding, so that students can see which bugs still lie in their code. In addition, the server supports server side autograding (which runs a grading script you provide) for scoring purposes. 
 * Submission downloading from our server, so that you can easily get all student's final submissions for an assignment if desired.
+* The client currently supports multiple languages Python 3, Scheme, SQL and support for other languages can be added. 
 
 # Installing OK
 
