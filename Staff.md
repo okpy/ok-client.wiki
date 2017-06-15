@@ -31,6 +31,7 @@ Installing OK provides a number of command line utilities:
 
 * `ok`: runs OK as if it had been compiled. All the options available in the [[compiled version|Students]] of OK are also present.
 * `ok-publish`: compiles a version of OK as a ZIP archive in the current directory. This can be distributed to students. This utility also accepts an optional flag `-d DEST`, which can be used to specify a destination for the published result -- the default is the current directory.
+    - If you get `No site packages directory found.` abort error, make sure `okpy` is not installed outside your virtualenv  (pip uninstall it if it is).
 * `ok-lock`: [[Locks|Locking]] all the tests specified by `config.json`.
 
 # Setting up an assignment
