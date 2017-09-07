@@ -30,6 +30,14 @@ All source code is found in the `client/` directory.
 * [[Protocols|Protocols]]: protocols that operate on tests
 * [[CLI|CLI]]: command line interface scripts
 
+## Using external packages
+
+If you use an external package (e.g. requests) and you'd like it to be bundled with the ok binary, then:
+
+1. Add it to `requirements.txt`
+2. Add it to the `EXTRA_PACKAGES` list in `client/cli/publish.py`
+3. Add it as an `install_requires` package in `setup.py`
+
 ## Tests
 
 All tests are found in the `tests/` directory, which mirrors the structure of the `client/` directory. Each test file corresponds to a file in `client/`.
