@@ -12,6 +12,8 @@ There is one way to specify ok_tests as a source:
 
 # Format
 
+The current format for configuration files is the following:
+
     test = {
       'name': 'name of assignment',
       'points': ... // number of points
