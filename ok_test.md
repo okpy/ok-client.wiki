@@ -12,31 +12,30 @@ There is one way to specify ok_tests as a source:
 
 # Format
 
-test = {
-  'name': 'name of assignment',
-  'points': ... // number of points
-  'suites': [ // suites of test cases
-    {
-      'cases': [ // individual test cases; can list multiple separated by commas
+    test = {
+      'name': 'name of assignment',
+      'points': ... // number of points
+      'suites': [ // suites of test cases
         {
-          'code': r""" // code to test and expect for
-          scm> (caddr '(1 2 3 4))
-          3
+          'cases': [ // individual test cases; can list multiple separated by commas
+            {
+              'code': r""" // code to test and expect for
+              scm> (caddr '(1 2 3 4))
+              3
+              """,
+              'hidden': ... // visible to student
+              'locked': ... // question is locked or unlocked
+            }
+          ],
+          'scored': ... // whether student answered question correctly
+          'setup': r""" // code needed to be executed to set up program
+          scm> (load 'hw08)
           """,
-          'hidden': ... // visible to student
-          'locked': ... // question is locked or unlocked
+          'teardown': 'code executed after test',
+          'type': 'type of ok test'
         }
-      ],
-      'scored': ... // whether student answered question correctly
-      'setup': r""" // code needed to be executed to set up program
-      scm> (load 'hw08)
-      """,
-      'teardown': 'code executed after test',
-      'type': 'type of ok test'
+      ]
     }
-  ]
-}
-
 
 # Developer Notes
 
